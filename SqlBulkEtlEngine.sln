@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SqlBulkEtlEngine.Core", "SqlBulkEtlEngine.Core\SqlBulkEtlEngine.Core.csproj", "{DF8FFC2B-284C-4C33-B5FE-7706BD7FA039}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SqlBulkEtlEngine.Cli", "SqlBulkEtlEngine.Cli\SqlBulkEtlEngine.Cli.csproj", "{508074C1-534A-4F1F-9202-6149624DB021}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SqlBulkEtlEngine.Tests", "SqlBulkEtlEngine.Tests\SqlBulkEtlEngine.Tests.csproj", "{553C8325-B2E7-486A-B358-EDEB604F96E7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DF8FFC2B-284C-4C33-B5FE-7706BD7FA039}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF8FFC2B-284C-4C33-B5FE-7706BD7FA039}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF8FFC2B-284C-4C33-B5FE-7706BD7FA039}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF8FFC2B-284C-4C33-B5FE-7706BD7FA039}.Release|Any CPU.Build.0 = Release|Any CPU
+		{508074C1-534A-4F1F-9202-6149624DB021}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{508074C1-534A-4F1F-9202-6149624DB021}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{508074C1-534A-4F1F-9202-6149624DB021}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{508074C1-534A-4F1F-9202-6149624DB021}.Release|Any CPU.Build.0 = Release|Any CPU
+		{553C8325-B2E7-486A-B358-EDEB604F96E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{553C8325-B2E7-486A-B358-EDEB604F96E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{553C8325-B2E7-486A-B358-EDEB604F96E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{553C8325-B2E7-486A-B358-EDEB604F96E7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
